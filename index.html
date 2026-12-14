@@ -581,7 +581,7 @@
   <div class="hero-left">
     <h1>Shresta<br/><span>Gourishetty</span></h1>
     <p class="hero-desc">
-      Management Engineering student at the University of Waterloo, building AI systems, data pipelines, and research frameworks at the intersection of technology and decision-making.
+      AI engineer finishing Management Engineering at the University of Waterloo (April 2027). I build and ship LLM agents, RAG and voice-AI products, and the evals that show they work. Looking for full-time Forward Deployed and AI Engineer roles.
     </p>
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary">View Projects</a>
@@ -592,12 +592,12 @@
     <div class="hero-pattern"></div>
     <div class="hero-stats" style="grid-template-columns: 1fr;">
       <div class="stat-box">
-        <div class="stat-num">162<span>K+</span></div>
-        <div class="stat-label">Anomalous contracts flagged · ML-powered procurement pipeline, Shadow Budget</div>
+        <div class="stat-num">200</div>
+        <div class="stat-label">Eval cases with SQL ground truth · Shadow Budget tool-use agent and MCP server</div>
       </div>
       <div class="stat-box">
-        <div class="stat-num">95<span>%</span></div>
-        <div class="stat-label">ML model accuracy · random forest on held-out test set, Stock Market Prediction</div>
+        <div class="stat-num">4</div>
+        <div class="stat-label">Voice-AI products shipped to production for clients · AI Engineer, Capston</div>
       </div>
       <div class="stat-box">
         <div class="stat-num">70<span>%</span></div>
@@ -621,6 +621,7 @@
         <span class="tag">VBA</span>
         <span class="tag">Java</span>
         <span class="tag">JavaScript</span>
+        <span class="tag">TypeScript</span>
         <span class="tag">HTML/CSS</span>
         <span class="tag">LaTeX</span>
       </div>
@@ -628,6 +629,12 @@
     <div class="skill-category">
       <div class="skill-cat-title">AI / ML</div>
       <div class="skill-tags">
+        <span class="tag">Tool-Use Agents</span>
+        <span class="tag">MCP</span>
+        <span class="tag">RAG</span>
+        <span class="tag">LangChain</span>
+        <span class="tag">LLM Evals</span>
+        <span class="tag">Voice Agents</span>
         <span class="tag">Machine Learning</span>
         <span class="tag">NLP</span>
         <span class="tag">Supervised Learning</span>
@@ -645,6 +652,14 @@
     <div class="skill-category">
       <div class="skill-cat-title">Tools & Frameworks</div>
       <div class="skill-tags">
+        <span class="tag">FastAPI</span>
+        <span class="tag">Docker</span>
+        <span class="tag">GitHub Actions</span>
+        <span class="tag">Next.js</span>
+        <span class="tag">OpenTelemetry</span>
+        <span class="tag">Azure</span>
+        <span class="tag">DuckDB</span>
+        <span class="tag">PostGIS</span>
         <span class="tag">Pandas</span>
         <span class="tag">NumPy</span>
         <span class="tag">Jupyter Notebook</span>
@@ -670,6 +685,19 @@
   <div class="section-tag">Where I've worked</div>
   <h2>Experience</h2>
   <div class="exp-list fade-up">
+
+    <div class="exp-item">
+      <div class="exp-period">May 2026 –<br/>Dec 2026</div>
+      <div class="exp-content">
+        <div class="exp-role">AI Engineer</div>
+        <div class="exp-company">Capston · Toronto, ON</div>
+        <ul class="exp-bullets">
+          <li>Shipped 4 client-facing voice-AI products to production (Python/FastAPI, Next.js, ElevenLabs, LiveKit, OpenAI API), turning client requirements into voice-agent prompt workflows, LLM transcript-to-summary pipelines and call scorecards.</li>
+          <li>Led a 3-part telemetry initiative from PRD to production, adding OpenTelemetry tracing across 4 services on a cost-capped Azure Monitor workspace to track usage, reliability and LLM cost by client and app; built a LangChain RAG pipeline within it.</li>
+          <li>Led a multi-provider feasibility study for generative AI image creation, built an in-product proof of concept, and secured an approved service spec with a human-in-the-loop approval workflow.</li>
+        </ul>
+      </div>
+    </div>
 
     <div class="exp-item">
       <div class="exp-period">Jan 2026 –<br/>Apr 2026</div>
@@ -718,69 +746,62 @@
   <div class="section-tag">What I've built</div>
   <h2>Projects</h2>
   <div class="projects-grid fade-up">
-
-    <div class="project-card">
-      <div class="project-num">01 / ML</div>
-      <div class="project-title">Stock Market Prediction</div>
+    <div class="project-card clickable" onclick="document.getElementById('modal-shadowbudget').classList.add('open'); document.body.style.overflow='hidden';">
+      <div class="project-num">01 / AI Agents · Evals · Data Engineering</div>
+      <div class="project-title">Shadow Budget Agent</div>
       <p class="project-desc">
-        Investigated whether U.S. presidential election outcomes predict stock market movement. Benchmarked 5 algorithms — random forest emerged as the optimal model at 95% accuracy on a held-out test set.
+        Ask questions in plain English about 1.27M federal procurement contracts. A Claude tool-use agent and a public MCP server answer through 6 read-only tools and cite contract IDs. A 200-case eval with SQL ground truth checks correctness, citations and numeric faithfulness. Built on my original pipeline, which flagged 162K+ anomalous contracts.
       </p>
       <div class="project-techs">
         <span class="tech-pill">Python</span>
-        <span class="tech-pill">Scikit-learn</span>
-        <span class="tech-pill">Random Forest</span>
-        <span class="tech-pill">Cross-validation</span>
+        <span class="tech-pill">Claude tool use</span>
+        <span class="tech-pill">MCP</span>
+        <span class="tech-pill">FastAPI</span>
+        <span class="tech-pill">DuckDB</span>
+        <span class="tech-pill">Docker</span>
+        <span class="tech-pill">GitHub Actions</span>
+        <span class="tech-pill">dbt</span>
+        <span class="tech-pill">Isolation Forest</span>
+      </div>
+      <div class="project-hint">↗ Click for full overview</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">02 / Agents · Search · Full-stack</div>
+      <div class="project-title">Bean There <span class="tech-pill" style="vertical-align:middle;">Work in progress</span></div>
+      <p class="project-desc">
+        A social coffee-date planner for Toronto, built as multiple services on Docker Compose. Milestone 1 is built: place ingest from Overture Maps, a PostGIS-backed API, and a React map with filters. Next: a Cohere Command tool-use agent that plans the outing, Cohere Embed for vibe matching, Cohere Rerank for group ranking, and a 30-scenario eval.
+      </p>
+      <div class="project-techs">
+        <span class="tech-pill">Cohere Command</span>
+        <span class="tech-pill">Cohere Embed</span>
+        <span class="tech-pill">Cohere Rerank</span>
+        <span class="tech-pill">FastAPI</span>
+        <span class="tech-pill">PostGIS</span>
+        <span class="tech-pill">React</span>
+        <span class="tech-pill">MapLibre</span>
+        <span class="tech-pill">Docker Compose</span>
       </div>
     </div>
 
     <div class="project-card clickable" onclick="document.getElementById('modal-llmeval').classList.add('open'); document.body.style.overflow='hidden';">
-      <div class="project-num">02 / NLP · LLM Research</div>
+      <div class="project-num">03 / LLM Evals · Research</div>
       <div class="project-title">LLM Evaluation Framework</div>
       <p class="project-desc">
-        Built an end-to-end evaluation pipeline for Q&A chatbots using Groq API (Llama 3.3 70B), comparing LLM-as-judge and human review scoring — achieving a 94% pass rate across 6 topic categories.
+        Version 1 scored a Q&A chatbot (Llama 3.3 70B on Groq) with an LLM judge and human review, and both passed it at 99%. <strong>Rebuild in progress:</strong> a model-swap study testing whether gpt-oss-20b can replace gpt-oss-120b on a 240-item, 8-slice dataset, with a cross-family judge checked against human labels.
       </p>
       <div class="project-techs">
         <span class="tech-pill">Python</span>
         <span class="tech-pill">Groq API</span>
-        <span class="tech-pill">Llama 3.3 70B</span>
+        <span class="tech-pill">gpt-oss-120b / 20b</span>
+        <span class="tech-pill">LLM-as-judge</span>
         <span class="tech-pill">Prompt Engineering</span>
       </div>
       <div class="project-hint">↗ Click for full overview + report</div>
     </div>
 
-    <div class="project-card">
-      <div class="project-num">03 / RecSys</div>
-      <div class="project-title">Movie Recommendation System</div>
-      <p class="project-desc">
-        Applied collaborative filtering to model user preference patterns across genres and demographics. Built a structured SQL schema to query user-film interaction data and identify bias patterns.
-      </p>
-      <div class="project-techs">
-        <span class="tech-pill">Python</span>
-        <span class="tech-pill">SQL</span>
-        <span class="tech-pill">Collaborative Filtering</span>
-        <span class="tech-pill">EDA</span>
-      </div>
-    </div>
-
-    <div class="project-card clickable" onclick="document.getElementById('modal-shadowbudget').classList.add('open'); document.body.style.overflow='hidden';">
-      <div class="project-num">04 / Data Engineering · Analytics</div>
-      <div class="project-title">Shadow Budget</div>
-      <p class="project-desc">
-        End-to-end data pipeline ingesting 1.27M rows of public procurement data into MySQL, with dbt transformation layers and Isolation Forest anomaly detection surfacing 162K+ suspicious contracts.
-      </p>
-      <div class="project-techs">
-        <span class="tech-pill">Python</span>
-        <span class="tech-pill">MySQL</span>
-        <span class="tech-pill">dbt</span>
-        <span class="tech-pill">Isolation Forest</span>
-        <span class="tech-pill">Streamlit</span>
-        <span class="tech-pill">Plotly</span>
-      </div>
-      <div class="project-hint">↗ Click for full overview</div>
-    </div>
-
     <div class="project-card clickable" onclick="document.getElementById('modal-letmecook').classList.add('open'); document.body.style.overflow='hidden';">
-      <div class="project-num">05 / Full-stack · Group Project</div>
+      <div class="project-num">04 / Full-stack · Group Project</div>
       <div class="project-title">Let it Cook — Recipe App</div>
       <p class="project-desc">
         A full-stack web platform helping university students plan meals around their ingredients, dietary restrictions, and weekly budget. Built collaboratively across 3 Agile sprints with a team of 4.
@@ -795,6 +816,33 @@
       <div class="project-hint">↗ Click for full overview + report</div>
     </div>
 
+    <div class="project-card">
+      <div class="project-num">05 / ML</div>
+      <div class="project-title">Stock Market Prediction</div>
+      <p class="project-desc">
+        Investigated whether U.S. presidential election outcomes predict stock market movement. Benchmarked 5 algorithms — random forest emerged as the optimal model at 95% accuracy on a held-out test set.
+      </p>
+      <div class="project-techs">
+        <span class="tech-pill">Python</span>
+        <span class="tech-pill">Scikit-learn</span>
+        <span class="tech-pill">Random Forest</span>
+        <span class="tech-pill">Cross-validation</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">06 / RecSys</div>
+      <div class="project-title">Movie Recommendation System</div>
+      <p class="project-desc">
+        Applied collaborative filtering to model user preference patterns across genres and demographics. Built a structured SQL schema to query user-film interaction data and identify bias patterns.
+      </p>
+      <div class="project-techs">
+        <span class="tech-pill">Python</span>
+        <span class="tech-pill">SQL</span>
+        <span class="tech-pill">Collaborative Filtering</span>
+        <span class="tech-pill">EDA</span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -803,7 +851,7 @@
     <div class="project-modal__top">
       <div>
         <div class="eyebrow">Full-stack project</div>
-        <h3 id="let-me-cook-title">Let Me Cook — Recipe App</h3>
+        <h3 id="let-me-cook-title">Let it Cook — Recipe App</h3>
       </div>
       <button class="project-modal__close" type="button" data-close-modal aria-label="Close project details">×</button>
     </div>
@@ -811,7 +859,7 @@
     <div class="project-modal__grid">
       <section class="project-modal__panel" aria-labelledby="let-me-cook-overview">
         <h4 id="let-me-cook-overview">Project overview</h4>
-        <p>Let Me Cook is a full-stack recipe and meal-planning web application built for university students who are managing meals with limited time, budget, cooking experience, and dietary constraints. The application recommends recipes based on available ingredients, dietary restrictions, budget goals, health goals, cuisine preferences, meal type, cooking time, ingredient availability, and rating.</p>
+        <p>Let it Cook is a full-stack recipe and meal-planning web application built for university students who are managing meals with limited time, budget, cooking experience, and dietary constraints. The application recommends recipes based on available ingredients, dietary restrictions, budget goals, health goals, cuisine preferences, meal type, cooking time, ingredient availability, and rating.</p>
         <p>The final system supported secure user accounts, profile-based preferences, recipe search and filtering, ingredient-based recipe matching, recipe scaling, recipe reviews, favourites, tried recipes, personal notes, budget-aware recommendations, nutritional information, cost estimates, ingredient substitutes, help icons, and a responsive interface.</p>
       </section>
 
@@ -853,17 +901,18 @@
   <div class="section-tag">Let's connect</div>
   <h2>Open to<br/>Opportunities</h2>
   <p class="contact-sub">
-    Looking for co-op and internship roles in AI research, data analysis, and ML engineering. Based in Kitchener, ON — open to remote and hybrid.
+    Looking for full-time Forward Deployed Engineer and AI Engineer roles after I graduate in April 2027.
   </p>
   <div class="contact-links">
     <a href="mailto:gourishettyshresta@gmail.com" class="contact-link contact-link-primary">Email Me</a>
-    <a href="https://linkedin.com" target="_blank" class="contact-link contact-link-secondary">LinkedIn</a>
+    <a href="assets/Shresta_Gourishetty_Resume.pdf" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-secondary">Résumé (PDF)</a>
+    <a href="https://www.linkedin.com/in/shrestagourishetty/" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-secondary">LinkedIn</a>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
-  © 2026 Shresta Gourishetty &nbsp;·&nbsp; Kitchener, ON &nbsp;·&nbsp; Built with HTML/CSS
+  © 2026 Shresta Gourishetty &nbsp;·&nbsp; Built with HTML/CSS
 </footer>
 
 <!-- ══ MODAL: Let it Cook ══ -->
@@ -1017,14 +1066,26 @@
   <div class="modal">
     <div class="modal-header">
       <button class="modal-close" onclick="closeModal('modal-shadowbudget')">✕</button>
-      <div class="modal-tag">Data Engineering · Anomaly Detection · Independent Project</div>
-      <div class="modal-title">Shadow Budget</div>
-      <div class="modal-subtitle">Public procurement pipeline — 162K+ anomalous contracts surfaced from 1.27M rows</div>
+      <div class="modal-tag">AI Agents · Evals · Data Engineering · Independent Project</div>
+      <div class="modal-title">Shadow Budget Agent</div>
+      <div class="modal-subtitle">A tool-use agent and MCP server over 1.27M federal contracts, built on a pipeline that flagged 162K+ anomalies</div>
     </div>
     <div class="modal-body">
 
       <div class="modal-section">
-        <div class="modal-section-title">Overview</div>
+        <div class="modal-section-title">Agent upgrade (Dec 2026)</div>
+        <p>Ask a question in plain English, such as "Which single-bid contracts over $1M did Transport Canada award in 2023?" The agent answers with tool calls over the contracts and anomaly flags, and cites the contract reference numbers it used, so every answer can be checked.</p>
+        <ul class="modal-bullets">
+          <li><strong>6 read-only tools</strong>: dataset overview, contract search with filters, contract lookup with flag reasons, vendor profile, department spend and anomaly lists. All of them use parameterised SQL, and none accepts free-form SQL.</li>
+          <li><strong>MCP server</strong>: the same tools are exposed over MCP, so Claude Desktop, Claude Code or any MCP client can use them.</li>
+          <li><strong>Agent loop</strong>: a hand-written Claude tool-use loop, so every call and result is saved in a trace that the API returns and the eval scores.</li>
+          <li><strong>Evals</strong>: 200 cases with ground truth computed in SQL, in 6 categories including 30 unanswerable questions. They score retrieval, answer correctness, citations and numeric faithfulness, which catches invented figures. Tool-level evals run in CI.</li>
+          <li><strong>Serving</strong>: FastAPI with a chat page, in Docker. DuckDB replaces MySQL for serving, so the database is one file. Per-IP and daily question caps keep the public demo safe. Tested at 1.27M rows: 0.6 GB server memory and 0.01–0.15 s searches.</li>
+        </ul>
+      </div>
+
+      <div class="modal-section">
+        <div class="modal-section-title">Original pipeline</div>
         <p>Shadow Budget is an end-to-end data engineering and analytics project that ingests, transforms, and analyzes 1.27 million rows of publicly available federal procurement data to surface irregular and potentially problematic government contracts. The project combines rule-based statistical flagging with machine learning anomaly detection, visualized through an interactive Streamlit + Plotly dashboard.</p>
       </div>
 
@@ -1058,6 +1119,12 @@
         <div class="modal-section-title">Tech Stack</div>
         <div class="modal-chips">
           <span class="modal-chip hl">Python</span>
+          <span class="modal-chip hl">Claude tool use</span>
+          <span class="modal-chip hl">MCP</span>
+          <span class="modal-chip hl">FastAPI</span>
+          <span class="modal-chip hl">DuckDB</span>
+          <span class="modal-chip hl">Docker</span>
+          <span class="modal-chip hl">GitHub Actions</span>
           <span class="modal-chip hl">MySQL</span>
           <span class="modal-chip hl">dbt</span>
           <span class="modal-chip hl">Isolation Forest (scikit-learn)</span>
@@ -1072,6 +1139,8 @@
       <div class="modal-section">
         <div class="modal-section-title">Skills Demonstrated</div>
         <div class="modal-chips">
+          <span class="modal-chip">Agent design</span>
+          <span class="modal-chip">Agent evaluation</span>
           <span class="modal-chip">Data pipeline design</span>
           <span class="modal-chip">ETL / ELT architecture</span>
           <span class="modal-chip">Anomaly detection</span>
@@ -1099,13 +1168,18 @@
       <button class="modal-close" onclick="closeModal('modal-llmeval')">✕</button>
       <div class="modal-tag">NLP · LLM Research · Independent Project</div>
       <div class="modal-title">LLM Evaluation Framework</div>
-      <div class="modal-subtitle">Automated Q&A assessment pipeline — 94% pass rate across 6 topic categories</div>
+      <div class="modal-subtitle">LLM-as-judge vs human review on Groq · version 1 complete, model-swap rebuild in progress</div>
     </div>
     <div class="modal-body">
 
       <div class="modal-section">
-        <div class="modal-section-title">Overview</div>
-        <p>A from-scratch Python evaluation pipeline for measuring large language model performance on Q&A tasks. The framework integrates the Groq API with Llama 3.3 70B, runs responses through two independent scoring methods — LLM-as-judge and human review — and compares their agreement to surface bias in automated evaluation. The project resulted in a 94% pass rate across a 20-question dataset spanning 6 topic categories, with full scoring analysis and reliability metrics.</p>
+        <div class="modal-section-title">Rebuild in progress</div>
+        <p>Version 2 asks a practical question: can a cheaper model safely replace a larger one? It compares gpt-oss-20b with gpt-oss-120b on a 240-item dataset across 8 slices, against success criteria set before any results come in. A judge from a different model family scores the answers, and its scores are checked against human labels with an agreement statistic (Cohen's kappa). Results will be posted here when the study is done.</p>
+      </div>
+
+      <div class="modal-section">
+        <div class="modal-section-title">Version 1 overview</div>
+        <p>A from-scratch Python evaluation pipeline for measuring large language model performance on Q&A tasks. The framework integrates the Groq API with Llama 3.3 70B, runs responses through two independent scoring methods — LLM-as-judge and human review — and compares their agreement to surface bias in automated evaluation. In version 1, both scoring methods passed the model on a 20-question dataset spanning 6 topic categories (99% pass rate).</p>
       </div>
 
       <div class="modal-section">
