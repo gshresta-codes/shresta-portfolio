@@ -581,7 +581,7 @@
   <div class="hero-left">
     <h1>Shresta<br/><span>Gourishetty</span></h1>
     <p class="hero-desc">
-      AI engineer finishing Management Engineering at the University of Waterloo (April 2027). I build and ship LLM agents, RAG and voice-AI products, and the evals that show they work. Looking for full-time Forward Deployed and AI Engineer roles.
+      Management Engineering student at the University of Waterloo, graduating April 2027. I build and ship AI agents, voice-AI products, data pipelines and the evals that show they work, and I like working directly with the people who use them. Open to full-time roles after I graduate.
     </p>
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary">View Projects</a>
@@ -631,7 +631,6 @@
       <div class="skill-tags">
         <span class="tag">Tool-Use Agents</span>
         <span class="tag">MCP</span>
-        <span class="tag">RAG</span>
         <span class="tag">LangChain</span>
         <span class="tag">LLM Evals</span>
         <span class="tag">Voice Agents</span>
@@ -692,9 +691,9 @@
         <div class="exp-role">AI Engineer</div>
         <div class="exp-company">Capston · Toronto, ON</div>
         <ul class="exp-bullets">
-          <li>Shipped 4 client-facing voice-AI products to production (Python/FastAPI, Next.js, ElevenLabs, LiveKit, OpenAI API), turning client requirements into voice-agent prompt workflows, LLM transcript-to-summary pipelines and call scorecards.</li>
-          <li>Led a 3-part telemetry initiative from PRD to production, adding OpenTelemetry tracing across 4 services on a cost-capped Azure Monitor workspace to track usage, reliability and LLM cost by client and app; built a LangChain RAG pipeline within it.</li>
-          <li>Led a multi-provider feasibility study for generative AI image creation, built an in-product proof of concept, and secured an approved service spec with a human-in-the-loop approval workflow.</li>
+          <li>Shipped 4 client-facing voice-AI products to production (Python/FastAPI, Next.js, ElevenLabs, LiveKit, OpenAI API), turning client requirements into voice-agent prompt workflows, LLM transcript-to-summary pipelines and call scorecards. One voice agent gathered input from 55+ business owners across Canada, and its summaries were used by a panel of leaders from major Canadian organizations.</li>
+          <li>Led a 3-part telemetry initiative from PRD to production: a shared OpenTelemetry tracing helper across 4 services, cost alerts on a cost-capped Azure Monitor workspace, and a live dashboard on the office screen showing app traffic, sign-ins, LLM health, errors and slow paths, which the team used to decide what to fix.</li>
+          <li>Compared 3 image-generation providers (OpenAI, Google Gemini, ByteDance), built an in-product proof of concept, and secured an approved service spec with a human-in-the-loop approval workflow.</li>
         </ul>
       </div>
     </div>
@@ -726,6 +725,19 @@
     </div>
 
     <div class="exp-item">
+      <div class="exp-period">Sep 2024 –<br/>Dec 2024</div>
+      <div class="exp-content">
+        <div class="exp-role">Technical Product Manager</div>
+        <div class="exp-company">ATS Corporation · Cambridge, ON</div>
+        <ul class="exp-bullets">
+          <li>Defined technical requirements for mechanical and tooling design on 4+ consumer goods and electronics automation projects, turning 40–50 customer requirements into Agile plans and running 4 two-week sprints with 5+ engineers.</li>
+          <li>Pulled project data from Oracle JD Edwards (ERP) into weekly technical reports that mapped customer requirements to engineering details, helping onboard mechanical, electrical and operations teams and prioritize a 15–20 item backlog.</li>
+          <li>Helped deliver a customer automation project 3 days early without cutting quality, and the customer returned to ATS for its next project, worth 2× the first.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
       <div class="exp-period">Jan 2023 –<br/>Apr 2023</div>
       <div class="exp-content">
         <div class="exp-role">Business Analyst</div>
@@ -750,7 +762,7 @@
       <div class="project-num">01 / AI Agents · Evals · Data Engineering</div>
       <div class="project-title">Shadow Budget Agent</div>
       <p class="project-desc">
-        Ask questions in plain English about 1.27M federal procurement contracts. A Claude tool-use agent and a public MCP server answer through 6 read-only tools and cite contract IDs. A 200-case eval with SQL ground truth checks correctness, citations and numeric faithfulness. Built on my original pipeline, which flagged 162K+ anomalous contracts.
+        Ask questions in plain English about Canadian federal contracts. A Claude agent and an MCP server answer through 6 read-only tools and cite contract IDs. On a 200-case eval with SQL ground truth, Claude Haiku scored 100% correct with 96.7% number faithfulness, for $0.14 a run, and matched Opus at 1/40th the cost. Built on my pipeline that ingested 1,274,009 contracts and flagged 162,054 (12.7%).
       </p>
       <div class="project-techs">
         <span class="tech-pill">Python</span>
@@ -770,25 +782,24 @@
       <div class="project-num">02 / Agents · Search · Full-stack</div>
       <div class="project-title">Bean There <span class="tech-pill" style="vertical-align:middle;">Work in progress</span></div>
       <p class="project-desc">
-        A social coffee-date planner for Toronto, built as multiple services on Docker Compose. Milestone 1 is built: place ingest from Overture Maps, a PostGIS-backed API, and a React map with filters. Next: a Cohere Command tool-use agent that plans the outing, Cohere Embed for vibe matching, Cohere Rerank for group ranking, and a 30-scenario eval.
+        A group café-crawl planner for Toronto. Milestone 1 of 6 is built: 4 Docker services (Postgres 17 + PostGIS, an ingest job, a FastAPI backend, a React + MapLibre frontend) that start with one command and map 10,195 places, including 2,809 cafés tagged by style, vibe and price. Next: live group voting over WebSocket and Redis, then Cohere Embed and Rerank for vibe matching and group ranking.
       </p>
       <div class="project-techs">
-        <span class="tech-pill">Cohere Command</span>
-        <span class="tech-pill">Cohere Embed</span>
-        <span class="tech-pill">Cohere Rerank</span>
         <span class="tech-pill">FastAPI</span>
         <span class="tech-pill">PostGIS</span>
         <span class="tech-pill">React</span>
         <span class="tech-pill">MapLibre</span>
         <span class="tech-pill">Docker Compose</span>
+        <span class="tech-pill">Redis (next)</span>
+        <span class="tech-pill">Cohere (next)</span>
       </div>
     </div>
 
     <div class="project-card clickable" onclick="document.getElementById('modal-llmeval').classList.add('open'); document.body.style.overflow='hidden';">
       <div class="project-num">03 / LLM Evals · Research</div>
-      <div class="project-title">LLM Evaluation Framework</div>
+      <div class="project-title">LLM Evaluation Harness</div>
       <p class="project-desc">
-        Version 1 scored a Q&A chatbot (Llama 3.3 70B on Groq) with an LLM judge and human review, and both passed it at 99%. <strong>Rebuild in progress:</strong> a model-swap study testing whether gpt-oss-20b can replace gpt-oss-120b on a 240-item, 8-slice dataset, with a cross-family judge checked against human labels.
+        Can a cheaper model replace a bigger one for a customer-facing Q&A assistant? The harness compares gpt-oss-20b with gpt-oss-120b on 240 questions in 8 categories, across 8 systems, against 7 pass thresholds set before any run. In the 40-question pilot, the small model cut cost 35.9%, short of the 40% bar, so the decision rule kept the big model. It has 5 CI workflows, including a PR eval gate and weekly drift checks, and 239 tests.
       </p>
       <div class="project-techs">
         <span class="tech-pill">Python</span>
@@ -901,7 +912,7 @@
   <div class="section-tag">Let's connect</div>
   <h2>Open to<br/>Opportunities</h2>
   <p class="contact-sub">
-    Looking for full-time Forward Deployed Engineer and AI Engineer roles after I graduate in April 2027.
+    Open to full-time roles after I graduate in April 2027. If you're building something interesting, I'd love to hear about it.
   </p>
   <div class="contact-links">
     <a href="mailto:gourishettyshresta@gmail.com" class="contact-link contact-link-primary">Email Me</a>
@@ -1079,7 +1090,9 @@
           <li><strong>6 read-only tools</strong>: dataset overview, contract search with filters, contract lookup with flag reasons, vendor profile, department spend and anomaly lists. All of them use parameterised SQL, and none accepts free-form SQL.</li>
           <li><strong>MCP server</strong>: the same tools are exposed over MCP, so Claude Desktop, Claude Code or any MCP client can use them.</li>
           <li><strong>Agent loop</strong>: a hand-written Claude tool-use loop, so every call and result is saved in a trace that the API returns and the eval scores.</li>
-          <li><strong>Evals</strong>: 200 cases with ground truth computed in SQL, in 6 categories including 30 unanswerable questions. They score retrieval, answer correctness, citations and numeric faithfulness, which catches invented figures. Tool-level evals run in CI.</li>
+          <li><strong>Evals</strong>: 200 cases with ground truth computed in SQL, in 6 categories including 30 unanswerable questions, with no LLM judge. They score retrieval, answer correctness, citations and numeric faithfulness, which catches invented figures. Tool-level evals run in CI on every PR.</li>
+          <li><strong>Results</strong> (on the 3,000-contract synthetic sample): Claude Haiku scored 100% correct, 100% cited and 96.7% number faithfulness on all 200 cases, for $0.14 and a 2.4 s median per question. Search scored 100% recall@10. On 24 cases, Haiku, Opus and gpt-oss-120b were all 100% correct, and Haiku matched Opus at about 1/40th the cost and twice the speed.</li>
+          <li><strong>Engineering</strong>: 109 tests, Docker and 2 GitHub Actions workflows.</li>
           <li><strong>Serving</strong>: FastAPI with a chat page, in Docker. DuckDB replaces MySQL for serving, so the database is one file. Per-IP and daily question caps keep the public demo safe. Tested at 1.27M rows: 0.6 GB server memory and 0.01–0.15 s searches.</li>
         </ul>
       </div>
@@ -1167,14 +1180,21 @@
     <div class="modal-header">
       <button class="modal-close" onclick="closeModal('modal-llmeval')">✕</button>
       <div class="modal-tag">NLP · LLM Research · Independent Project</div>
-      <div class="modal-title">LLM Evaluation Framework</div>
-      <div class="modal-subtitle">LLM-as-judge vs human review on Groq · version 1 complete, model-swap rebuild in progress</div>
+      <div class="modal-title">LLM Evaluation Harness</div>
+      <div class="modal-subtitle">Can a cheaper model replace a bigger one? Model-swap study on Groq, pilot complete</div>
     </div>
     <div class="modal-body">
 
       <div class="modal-section">
-        <div class="modal-section-title">Rebuild in progress</div>
-        <p>Version 2 asks a practical question: can a cheaper model safely replace a larger one? It compares gpt-oss-20b with gpt-oss-120b on a 240-item dataset across 8 slices, against success criteria set before any results come in. A judge from a different model family scores the answers, and its scores are checked against human labels with an agreement statistic (Cohen's kappa). Results will be posted here when the study is done.</p>
+        <div class="modal-section-title">Version 2: model-swap study</div>
+        <p>Can gpt-oss-20b replace gpt-oss-120b for a customer-facing Q&A assistant, and can an LLM judge replace a human reviewer in CI?</p>
+        <ul class="modal-bullets">
+          <li><strong>Dataset</strong>: 240 questions in 8 categories of 30 (hard facts, false premises, unanswerable, multi-step, code, instruction-following, answering from a document, easy facts), split into 40 tuning and 200 test questions, with a datasheet.</li>
+          <li><strong>Design</strong>: 8 systems, including 2 sanity baselines that check the judge can't be fooled, and 7 pass thresholds written down before any run, such as cost cut of at least 40%, judge–human agreement (Cohen's kappa) of at least 0.6, and p95 latency under 2 s.</li>
+          <li><strong>Pilot (40 tuning questions)</strong>: the big model passed 97.5% and the small one 90.0%, a gap that isn't statistically significant (p = 0.375). The small model cut cost 35.9%, short of the 40% bar, so the harness recommended keeping the big model.</li>
+          <li><strong>Engineering</strong>: 5 CI workflows (tests, an eval gate on every PR, weekly drift and model-availability checks, wiki sync), 239 tests and 11 judge test cases. It runs on Groq's free tier for $0 and resumes the next day when it hits the daily limit.</li>
+          <li><strong>Next</strong>: the main run on the 200 test questions and the human-labelled judge study.</li>
+        </ul>
       </div>
 
       <div class="modal-section">
