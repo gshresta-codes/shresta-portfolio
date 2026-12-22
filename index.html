@@ -232,6 +232,12 @@
 
   /* ── PROJECTS ── */
   #projects { background: #f0ede6; }
+  #design { background: var(--paper); }
+  #beyond { background: #f0ede6; }
+  .design-stories { margin-top: 1.25rem; font-size: 0.9rem; line-height: 1.6; }
+  .design-stories summary { cursor: pointer; font-weight: 600; }
+  .design-stories ul { margin: 0.75rem 0 0 1.1rem; }
+  .design-stories li { margin-bottom: 0.5rem; }
   .projects-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 1.5px; background: var(--border);
@@ -572,6 +578,8 @@
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#design">Design</a></li>
+    <li><a href="#beyond">Blog</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -906,6 +914,86 @@
     </div>
   </div>
 </dialog>
+
+<!-- DESIGN / HCI -->
+<section id="design">
+  <div class="section-tag">How I design</div>
+  <h2>UX &amp; Prototyping</h2>
+  <div class="projects-grid fade-up">
+    <div class="project-card">
+      <div class="project-num">01 / HCI · User Research · Low-fidelity Prototyping</div>
+      <div class="project-title">Twilight <span class="tech-pill" style="vertical-align:middle;">Prototypes coming soon</span></div>
+      <p class="project-desc">
+        A shared organizer for busy families. Calendars, group chats and paper lists leave one parent carrying most of the mental load, which leads to missed appointments and duplicate grocery runs. Twilight brings household profiles, a shared calendar, grocery lists that respect each person's dietary needs, recurring routines and reminders into one place.
+      </p>
+      <p class="project-desc">
+        Group project, built research-first. We wrote 4 personas (from a single parent to a grandparent who needs larger text) and 6 real-life task scenarios, then sorted features into must, should, could and won't include. Ads, smart-home hooks and AI predictions were left out on purpose to keep the first design simple. From there the focus stayed on low-fidelity work: rough Figma wireframes and flows to test the structure and tasks before any visual polish.
+      </p>
+      <div class="project-techs">
+        <span class="tech-pill">Figma</span>
+        <span class="tech-pill">Personas</span>
+        <span class="tech-pill">Task scenarios</span>
+        <span class="tech-pill">Requirements (MoSCoW)</span>
+        <span class="tech-pill">Low-fi wireframes</span>
+      </div>
+      <details class="design-stories">
+        <summary>User stories (6)</summary>
+        <ul>
+          <li><strong>Planning around everyone.</strong> As a working parent, I want to see every family member's availability in one place, so I can make plans without confirming with each person out loud.</li>
+          <li><strong>Shared grocery list.</strong> As a partner who sometimes shops, I want a live grocery list my partner can update, so I don't guess, overspend or buy duplicates.</li>
+          <li><strong>Family trip dates.</strong> As a parent planning a spring-break trip, I want each person to add their days off, so I can find dates that work for kids at different schools.</li>
+          <li><strong>A busy errand day.</strong> As a stay-at-home parent, I want fixed tasks like school pickup kept separate from flexible errands, so I can fit errands around them without missing anything.</li>
+          <li><strong>Recurring appointments.</strong> As a parent of a child with monthly check-ups, I want recurring appointments with reminders, so we can plan our work days around them.</li>
+          <li><strong>Mixed dietary needs.</strong> As the person who shops for a vegetarian, vegan and meat-eating household, I want a list that tracks each person's dietary needs, so one trip covers everyone.</li>
+        </ul>
+      </details>
+      <!-- Screenshots of the Figma low-fi prototypes go here -->
+    </div>
+  </div>
+</section>
+
+<!-- BEYOND THE RESUME (blog) -->
+<section id="beyond">
+  <div class="section-tag">Off the clock</div>
+  <h2>Beyond the Resume</h2>
+  <div class="projects-grid fade-up">
+    <div class="project-card">
+      <div class="project-num">01 / Personal Finance</div>
+      <div class="project-title">How I Started Investing <span class="tech-pill" style="vertical-align:middle;">In progress</span></div>
+      <p class="project-desc">
+        How I began my investment journey as a student: where I started, what I learned along the way, and the habits I'm still building.
+      </p>
+      <div class="project-techs">
+        <span class="tech-pill">Investing</span>
+        <span class="tech-pill">Personal finance</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">02 / Food · Exploring</div>
+      <div class="project-title">A Love Letter to Food and Exploring <span class="tech-pill" style="vertical-align:middle;">In progress</span></div>
+      <p class="project-desc">
+        Why trying new food is my favourite way to get to know a place, and the cafés, restaurants and neighbourhoods I keep coming back to.
+      </p>
+      <div class="project-techs">
+        <span class="tech-pill">Food</span>
+        <span class="tech-pill">Exploring</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-num">03 / City Life</div>
+      <div class="project-title">Making a New City Feel Like Home <span class="tech-pill" style="vertical-align:middle;">In progress</span></div>
+      <p class="project-desc">
+        How to adapt to a new city: settling in, exploring on a budget, and making new friends when you don't know anyone yet.
+      </p>
+      <div class="project-techs">
+        <span class="tech-pill">New cities</span>
+        <span class="tech-pill">Community</span>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- CONTACT -->
 <section id="contact">
